@@ -6,6 +6,13 @@
   <a href="#license"><img src="https://img.shields.io/badge/License-MIT-lightgrey.svg" alt="MIT License"></a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/demo-dark.gif">
+    <img src="assets/demo-light.gif" alt="Animation: the agentic sampler walks a building knowledge graph and picks the inputs for forecasting the temperature in zone 016 of LBNL59" width="100%">
+  </picture>
+</p>
+
 This repository accompanies the [TopoBrick](https://arxiv.org/abs/2607.06349) paper. TopoBrick is a training-free framework for zero-shot building IoT forecasting. It constructs a compact structural skeleton from a Brick knowledge graph and uses an agentic topology sampler to select target-centric exogenous variables. The selected variables are organized by deployment-time availability, separating past-known sensor states from future-known calendar, schedule, and meteorological inputs. Across three real-world buildings, TopoBrick outperforms strong zero-shot baselines on two of the three and remains competitive with fully trained building-specific models; its gains are concentrated where the routed variables reflect real physical coupling.
 
 ## Pipeline
